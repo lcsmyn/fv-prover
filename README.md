@@ -1,6 +1,6 @@
 # FV-Prover
 
-This project is forked from [FVEL](https://github.com/FVELER/FVEL/tree/main/src/prover). Code in `rag_dataset` and `retrieval_small` was written by me. 
+This project is forked from [FVEL](https://github.com/FVELER/FVEL/tree/main/src/prover). Code in `rag_extraction` and `retrieval_small` was written by me. 
 
 This is the code for Lucas Yuan's 2025 Non-Trivial Fellowship Project.  Note: the following evaluation process will likely not work -- I finished this code a very short time before the deadline, so I had little time to clean up the repository and properly document.  Most of the files here are copied from other repositories (LeanDojo and FVEL) and are in various stages of completion.  The relevant files for the evaluation are src/retrieval_small/model.py, post.py, and isaCheck.py.
 
